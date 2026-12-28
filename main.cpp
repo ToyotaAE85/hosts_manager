@@ -1,7 +1,7 @@
 #include "./win32_api.hpp"
-#include "./system.hpp"
 
-#include <exception>
+import std;
+import System;
 
 int WINAPI wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE, _In_ PWSTR, _In_ int nCmdShow) {
 
